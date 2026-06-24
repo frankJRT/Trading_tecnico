@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+.cache/
+.agents/
+
+dashboard.html
+dashboard_web.html
+webapp.out.log
+webapp.err.log
+
+.env
+.venv/
+venv/

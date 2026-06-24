@@ -1,0 +1,1 @@
+"""Trading tecnico analysis package."""
